@@ -2,6 +2,12 @@
 
 A hands-on exploration of core unsupervised machine learning techniques in Python using **scikit-learn**, **SciPy** and **Matplotlib**: projecting high-dimensional data into 2D, finding the right number of clusters, and comparing hierarchical clustering strategies.
 
+## Architecture
+
+![Unsupervised Learning: Dimensionality Reduction and Clustering architecture](docs/architecture.png)
+
+Three experiments in one notebook: 2-D projections, choosing K for K-means, and linkage comparison.
+
 ## Skills Demonstrated
 
 - Feature standardisation with `StandardScaler`
